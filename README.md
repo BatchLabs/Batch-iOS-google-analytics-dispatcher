@@ -23,7 +23,7 @@ You can find a guide explaining how to use the reported events [here](https://he
 
 ## CocoaPods
 
-CocoaPods trunk is read-only: 1.0.1 is the last version published there.
+CocoaPods trunk is read-only: 1.0.1 is the last version published there. Google Analytics for iOS was sunset: use the [Firebase dispatcher](https://github.com/BatchLabs/Batch-iOS-firebase-dispatcher), which supports SPM, instead.
 
 ```
 pod 'BatchGoogleAnalyticsDispatcher'
